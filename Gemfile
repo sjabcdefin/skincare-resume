@@ -56,7 +56,7 @@ end
 
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
-  gem 'capybara'
+  gem 'capybara', github: 'teamcapybara/capybara', ref: '0a1a87b'
   gem 'minitest', '~> 6.0'
   gem 'minitest-mock', '~> 5.27'
   gem 'minitest-stub_any_instance'
