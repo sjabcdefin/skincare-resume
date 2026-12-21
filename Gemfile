@@ -67,7 +67,7 @@ gem 'dotenv-rails', groups: %i[development test]
 
 gem 'json', '< 4'
 
-gem 'kamal', '2.12.0'
+gem 'kamal', '2.13.0'
 
 gem 'omniauth-google-oauth2'
 gem 'omniauth-rails_csrf_protection'
