@@ -20,7 +20,8 @@ RUN apt-get update -qq && \
       libjemalloc2 \
       libvips \
       libyaml-dev \
-      build-essential && \
+      build-essential \
+      libssl-dev&& \
     rm -rf /var/lib/apt/lists /var/cache/apt/archives
 
 # Set production environment
